@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free cake pricing calculator for home bakers</title>
+<meta name="description" content="Price your cake or baked goods by adding ingredients, packaging and your time, with margin on the final price. Free, no sign-up, works on your phone.">
+<link rel="canonical" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/en/pricing-calculator/">
+<link rel="alternate" hreflang="en" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/en/pricing-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/calculadora-precificacao/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free cake pricing calculator for home bakers">
+<meta property="og:description" content="Ingredients + packaging + your time + margin on the final price. No guessing.">
+<meta property="og:url" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/en/pricing-calculator/">
+<meta property="og:image" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/assets/cover-en.svg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--brown:#4a2c17;--cream:#fff7ec;--sand:#f3e3cb;--accent:#c97a3d;--ink:#33241a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:var(--brown);color:#fff7ec;padding:2rem 1.2rem;text-align:center}
+header .kicker{letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;opacity:.85}
+h1{max-width:44rem;margin:.6rem auto;font-size:clamp(1.6rem,4.5vw,2.4rem);line-height:1.2}
+header p{max-width:40rem;margin:0 auto;opacity:.92}
+main{max-width:44rem;margin:0 auto;padding:1.5rem 1.2rem 3rem}
+.card{background:#fff;border:1px solid var(--sand);border-radius:16px;padding:1.2rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .3rem}
+label span{font-weight:400;opacity:.8;font-size:.92rem}
+input{width:100%;font-size:1.05rem;padding:.75rem .9rem;border:1.5px solid var(--sand);border-radius:10px;background:#fffdf8;color:var(--ink)}
+input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.result{background:var(--brown);color:#fff7ec;border-radius:16px;padding:1.4rem;text-align:center;margin:1.2rem 0}
+.result .price{font-size:2.4rem;font-weight:800;line-height:1.1}
+.result table{width:100%;margin-top:1rem;border-collapse:collapse;font-size:.98rem}
+.result td{padding:.35rem .4rem;border-top:1px solid rgba(255,247,236,.25);text-align:left}
+.result td:last-child{text-align:right;font-weight:700}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;cursor:pointer;text-decoration:none;font-weight:700;padding:.9rem 1.6rem;border-radius:999px;margin:.4rem .2rem;font-size:1rem}
+.btn.secondary{background:#fff;color:var(--brown);border:1.5px solid var(--sand)}
+.small{font-size:.9rem;opacity:.85}
+.warn{background:#fff3e0;border:1px solid #f0c48c;border-radius:12px;padding:.9rem 1.1rem}
+footer{text-align:center;padding:1.5rem;font-size:.9rem;opacity:.8}
+a{color:var(--accent)}
+@media print{header,.cta,.noprint{display:none}body{background:#fff}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Cake pricing calculator for home bakers","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+</head>
+<body>
+<header>
+<p class="kicker">Free tool · Home Bakery Organized</p>
+<h1>Cake pricing calculator for home bakers</h1>
+<p>Add ingredients, packaging and your time. Margin goes on the final price, the right way. No sign-up: the math runs on your phone and nothing is sent anywhere.</p>
+</header>
+<main>
+<div class="card">
+<label for="ing">Recipe ingredients ($) <span>— what you actually used, not the whole package</span></label>
+<input id="ing" type="number" inputmode="decimal" min="0" step="0.01" value="12.00">
+<div class="grid">
+<div><label for="emb">Packaging ($) <span>box, ribbon, board, bag</span></label>
+<input id="emb" type="number" inputmode="decimal" min="0" step="0.01" value="2.50"></div>
+<div><label for="un">Yield (units) <span>1 = whole cake</span></label>
+<input id="un" type="number" inputmode="numeric" min="1" step="1" value="1"></div>
+<div><label for="min">Your time (minutes) <span>baking + decorating + cleanup</span></label>
+<input id="min" type="number" inputmode="numeric" min="0" step="1" value="60"></div>
+<div><label for="hora">Your hourly rate ($)</label>
+<input id="hora" type="number" inputmode="decimal" min="0" step="0.50" value="15"></div>
+<div><label for="margem">Target margin (%) <span>on the final price</span></label>
+<input id="margem" type="number" inputmode="decimal" min="0" max="95" step="1" value="40"></div>
+<div><label for="fixos">Overhead (%) <span>gas, power, water, wear: 10 to 15% is common</span></label>
+<input id="fixos" type="number" inputmode="decimal" min="0" max="100" step="1" value="10"></div>
+<div><label for="taxa">Selling fee (%) <span>platform/card, if any</span></label>
+<input id="taxa" type="number" inputmode="decimal" min="0" max="90" step="0.1" value="0"></div>
+</div>
+<p class="small">Defaults are a fictional example. Replace them with your numbers.</p>
+</div>
+
+<div class="result" aria-live="polite">
+<div>Suggested price <span id="perUnitLabel"></span></div>
+<div class="price" id="price">$0.00</div>
+<table>
+<tr><td>Ingredients</td><td id="rIng">—</td></tr>
+<tr><td>Packaging</td><td id="rEmb">—</td></tr>
+<tr><td>Your time</td><td id="rTempo">—</td></tr>
+<tr><td>Overhead</td><td id="rFixos">—</td></tr>
+<tr><td>Total cost</td><td id="rCusto">—</td></tr>
+<tr><td>Left over (margin, before tax)</td><td id="rSobra">—</td></tr>
+</table>
+</div>
+
+<p class="warn"><strong>Markup is not margin.</strong> Adding 40% on top of cost does not leave a 40% margin in the final price. This calculator divides cost by (1 − margin − fee), which keeps the margin you chose.</p>
+
+<div class="noprint" style="text-align:center">
+<button class="btn secondary" id="copyBtn" type="button">Copy summary</button>
+<button class="btn secondary" type="button" onclick="window.print()">Print / save PDF</button>
+<p class="small" id="copyMsg" role="status"></p>
+</div>
+
+<div class="card cta" style="text-align:center">
+<h2>Want this for every product, without redoing the math?</h2>
+<p>The calculator handles one product at a time. The <strong>Home Bakery Organized Kit</strong> is the spreadsheet with ingredient cost per unit, pricing for every item, order tracking with deposit and balance, weekly menu grid and monthly cash.</p>
+<p><strong>US$14.99 · instant download</strong></p>
+<a class="btn" href="https://lucasschmidle.gumroad.com/l/xckobg?utm_source=github_pages&amp;utm_medium=organic&amp;utm_campaign=kit_home_bakery_2026_12&amp;utm_content=calculator_en">Get the spreadsheet</a>
+<p class="small">Digital product. No sales results promised; your prices are your decision. <a href="../">Read the full pricing and orders tutorial</a>.</p>
+</div>
+
+<p class="small"><a href="../../calculadora-precificacao/">Ler em português</a></p>
+</main>
+<footer>Home Bakery Organized · free calculator · fictional examples, use your own numbers</footer>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = v => v.toLocaleString("en-US",{style:"currency",currency:"USD"});
+const num = id => Math.max(0, parseFloat(String($(id).value).replace(",",".")) || 0);
+function calc(){
+  const ing=num("ing"), emb=num("emb"), un=Math.max(1,Math.round(num("un"))||1);
+  const tempo=num("min")/60*num("hora");
+  const margem=Math.min(95,num("margem"))/100, taxa=Math.min(90,num("taxa"))/100;
+  const fixos=(ing+emb+tempo)*Math.min(100,num("fixos"))/100;
+  const custo=ing+emb+tempo+fixos, denom=1-margem-taxa;
+  const precoTotal=denom>0.01 ? custo/denom : 0, precoUn=precoTotal/un;
+  $("price").textContent=fmt(precoUn);
+  $("perUnitLabel").textContent=un>1 ? "per unit" : "for the product";
+  $("rIng").textContent=fmt(ing); $("rEmb").textContent=fmt(emb);
+  $("rTempo").textContent=fmt(tempo); $("rFixos").textContent=fmt(fixos); $("rCusto").textContent=fmt(custo)+(un>1?" ("+fmt(custo/un)+"/unit)":"");
+  $("rSobra").textContent=fmt(precoTotal-custo-precoTotal*taxa);
+  return {ing,emb,tempo,fixos,custo,precoTotal,precoUn,un,margem:margem*100};
+}
+["ing","emb","un","min","hora","margem","taxa","fixos"].forEach(id=>$(id).addEventListener("input",calc));
+calc();
+$("copyBtn").addEventListener("click",async()=>{
+  const r=calc();
+  const txt="Bakery pricing\nIngredients: "+fmt(r.ing)+"\nPackaging: "+fmt(r.emb)+"\nMy time: "+fmt(r.tempo)+"\nOverhead: "+fmt(r.fixos)+"\nTotal cost: "+fmt(r.custo)+"\nMargin: "+r.margem+"%\nSuggested price: "+fmt(r.precoUn)+(r.un>1?" per unit ("+fmt(r.precoTotal)+" total)":"");
+  try{await navigator.clipboard.writeText(txt);$("copyMsg").textContent="Summary copied.";}
+  catch(e){$("copyMsg").textContent=txt;}
+});
+</script>
+</body>
+</html>

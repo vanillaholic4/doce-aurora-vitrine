@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora gratuita de precificação para confeitaria caseira</title>
+<meta name="description" content="Calcule o preço do bolo ou doce somando ingredientes, embalagem e seu tempo, com margem sobre o preço final. Grátis, sem cadastro, direto no celular.">
+<link rel="canonical" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/calculadora-precificacao/">
+<link rel="alternate" hreflang="pt-BR" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/calculadora-precificacao/">
+<link rel="alternate" hreflang="en" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/en/pricing-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora gratuita de precificação para confeitaria">
+<meta property="og:description" content="Ingredientes + embalagem + seu tempo + margem sobre o preço final. Sem chute.">
+<meta property="og:url" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/calculadora-precificacao/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/assets/capa-pt.svg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--brown:#4a2c17;--cream:#fff7ec;--sand:#f3e3cb;--accent:#c97a3d;--ink:#33241a;--ok:#2e7d4f}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:var(--brown);color:#fff7ec;padding:2rem 1.2rem;text-align:center}
+header .kicker{letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;opacity:.85}
+h1{max-width:44rem;margin:.6rem auto;font-size:clamp(1.6rem,4.5vw,2.4rem);line-height:1.2}
+header p{max-width:40rem;margin:0 auto;opacity:.92}
+main{max-width:44rem;margin:0 auto;padding:1.5rem 1.2rem 3rem}
+.card{background:#fff;border:1px solid var(--sand);border-radius:16px;padding:1.2rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .3rem}
+label span{font-weight:400;opacity:.8;font-size:.92rem}
+input{width:100%;font-size:1.05rem;padding:.75rem .9rem;border:1.5px solid var(--sand);border-radius:10px;background:#fffdf8;color:var(--ink)}
+input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.result{background:var(--brown);color:#fff7ec;border-radius:16px;padding:1.4rem;text-align:center;margin:1.2rem 0}
+.result .price{font-size:2.4rem;font-weight:800;line-height:1.1}
+.result table{width:100%;margin-top:1rem;border-collapse:collapse;font-size:.98rem}
+.result td{padding:.35rem .4rem;border-top:1px solid rgba(255,247,236,.25);text-align:left}
+.result td:last-child{text-align:right;font-weight:700}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;cursor:pointer;text-decoration:none;font-weight:700;padding:.9rem 1.6rem;border-radius:999px;margin:.4rem .2rem;font-size:1rem}
+.btn.secondary{background:#fff;color:var(--brown);border:1.5px solid var(--sand)}
+.btn:hover{filter:brightness(1.07)}
+.small{font-size:.9rem;opacity:.85}
+.warn{background:#fff3e0;border:1px solid #f0c48c;border-radius:12px;padding:.9rem 1.1rem}
+footer{text-align:center;padding:1.5rem;font-size:.9rem;opacity:.8}
+a{color:var(--accent)}
+@media print{header,.cta,.noprint{display:none}body{background:#fff}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de precificação para confeitaria caseira","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}
+</script>
+</head>
+<body>
+<header>
+<p class="kicker">Ferramenta gratuita · Confeitaria Organizada</p>
+<h1>Calculadora de precificação para confeitaria caseira</h1>
+<p>Some ingredientes, embalagem e o seu tempo. A margem entra sobre o preço final, do jeito certo. Sem cadastro: a conta roda no seu celular e nada é enviado.</p>
+</header>
+<main>
+<div class="card">
+<label for="ing">Ingredientes da receita (R$) <span>— some o custo do que você realmente usou, não o pacote inteiro</span></label>
+<input id="ing" type="number" inputmode="decimal" min="0" step="0.01" value="18.50">
+<div class="grid">
+<div>
+<label for="emb">Embalagem (R$) <span>caixa, fita, forminha, sacola</span></label>
+<input id="emb" type="number" inputmode="decimal" min="0" step="0.01" value="3.50">
+</div>
+<div>
+<label for="un">Rendimento (unidades) <span>1 = bolo inteiro</span></label>
+<input id="un" type="number" inputmode="numeric" min="1" step="1" value="1">
+</div>
+<div>
+<label for="min">Seu tempo (minutos) <span>produção + montagem + limpeza</span></label>
+<input id="min" type="number" inputmode="numeric" min="0" step="1" value="60">
+</div>
+<div>
+<label for="hora">Valor da sua hora (R$)</label>
+<input id="hora" type="number" inputmode="decimal" min="0" step="0.50" value="20">
+</div>
+<div>
+<label for="margem">Margem desejada (%) <span>sobre o preço final</span></label>
+<input id="margem" type="number" inputmode="decimal" min="0" max="95" step="1" value="40">
+</div>
+<div>
+<label for="fixos">Custos fixos (%) <span>gás, luz, água, desgaste: 10 a 15% é comum</span></label>
+<input id="fixos" type="number" inputmode="decimal" min="0" max="100" step="1" value="10">
+</div>
+<div>
+<label for="taxa">Taxa de venda (%) <span>plataforma/cartão, se houver</span></label>
+<input id="taxa" type="number" inputmode="decimal" min="0" max="90" step="0.1" value="0">
+</div>
+</div>
+<p class="small">Os valores acima são um exemplo fictício. Troque pelos seus números.</p>
+</div>
+
+<div class="result" aria-live="polite">
+<div>Preço sugerido <span id="perUnitLabel"></span></div>
+<div class="price" id="price">R$ 0,00</div>
+<table>
+<tr><td>Ingredientes</td><td id="rIng">—</td></tr>
+<tr><td>Embalagem</td><td id="rEmb">—</td></tr>
+<tr><td>Seu tempo</td><td id="rTempo">—</td></tr>
+<tr><td>Custos fixos</td><td id="rFixos">—</td></tr>
+<tr><td>Custo total</td><td id="rCusto">—</td></tr>
+<tr><td>Sobra (margem, antes de imposto)</td><td id="rSobra">—</td></tr>
+</table>
+</div>
+
+<p class="warn"><strong>Markup não é margem.</strong> Somar 40% sobre o custo não deixa 40% de margem no preço final. Esta calculadora divide o custo por (1 − margem − taxa), que é a conta que mantém a margem que você escolheu.</p>
+
+<div class="noprint" style="text-align:center">
+<button class="btn secondary" id="copyBtn" type="button">Copiar resumo</button>
+<button class="btn secondary" type="button" onclick="window.print()">Imprimir / salvar PDF</button>
+<p class="small" id="copyMsg" role="status"></p>
+</div>
+
+<div class="card cta" style="text-align:center">
+<h2>Quer fazer isso para todos os produtos, sem refazer a conta?</h2>
+<p>A calculadora resolve um produto por vez. O <strong>Kit Confeitaria Organizada</strong> é a planilha com custo de ingrediente por unidade calculado, precificação de cada item, controle de encomendas com sinal e saldo, grade semanal e caixa do mês.</p>
+<p><strong>R$ 67 · acesso imediato</strong></p>
+<a class="btn" href="https://pay.kiwify.com.br/VoOCPgP?utm_source=github_pages&amp;utm_medium=organic&amp;utm_campaign=kit_confeitaria_2026_12&amp;utm_content=calculadora_pt">Quero a planilha</a>
+<p class="small">Produto digital. Não promete resultado de venda; seus preços são decisão sua. <a href="../">Ler o tutorial completo de precificação e encomendas</a>.</p>
+</div>
+
+<!-- Captura opt-in: endpoint configurável. Preencher CAPTURE_ENDPOINT com a URL do formulário
+     (Google Forms/Tally) criado na conta do Lucas; sem endpoint, o formulário fica oculto
+     para não coletar dado sem destino. Ver README do pacote parceiros-ferramenta-2026-12-14. -->
+<div class="card" id="captureCard" hidden>
+<h2>Receba a tabela de custo por unidade</h2>
+<p>Deixe seu e-mail e receba a tabela gratuita para converter preço de pacote em custo por grama, ml e unidade. Sem spam; cancele quando quiser.</p>
+<form id="captureForm">
+<label for="email">Seu e-mail</label>
+<input id="email" type="email" required autocomplete="email" placeholder="voce@exemplo.com">
+<label style="font-weight:400"><input type="checkbox" id="consent" required style="width:auto"> Aceito receber a tabela e e-mails sobre precificação e encomendas. Posso cancelar a qualquer momento.</label>
+<button class="btn" type="submit">Quero a tabela gratuita</button>
+<p class="small" id="captureMsg" role="status"></p>
+</form>
+</div>
+
+<p class="small"><a href="../en/pricing-calculator/">Read in English</a></p>
+</main>
+<footer>Confeitaria Organizada · calculadora gratuita · exemplos fictícios, troque pelos seus números</footer>
+<script>
+const CAPTURE_ENDPOINT = ""; // TODO pai/Lucas: URL do formulário de captura (ver comentário acima)
+const $ = id => document.getElementById(id);
+const fmt = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const num = id => Math.max(0, parseFloat(String($(id).value).replace(",",".")) || 0);
+function calc(){
+  const ing=num("ing"), emb=num("emb"), un=Math.max(1,Math.round(num("un"))||1);
+  const tempo=num("min")/60*num("hora");
+  const margem=Math.min(95,num("margem"))/100, taxa=Math.min(90,num("taxa"))/100;
+  const fixos=(ing+emb+tempo)*Math.min(100,num("fixos"))/100;
+  const custo=ing+emb+tempo+fixos;
+  const denom=1-margem-taxa;
+  const precoTotal=denom>0.01 ? custo/denom : 0;
+  const precoUn=precoTotal/un;
+  $("price").textContent=fmt(precoUn);
+  $("perUnitLabel").textContent=un>1 ? "por unidade" : "do produto";
+  $("rIng").textContent=fmt(ing); $("rEmb").textContent=fmt(emb);
+  $("rTempo").textContent=fmt(tempo); $("rFixos").textContent=fmt(fixos); $("rCusto").textContent=fmt(custo)+(un>1?" ("+fmt(custo/un)+"/un)":"");
+  $("rSobra").textContent=fmt(precoTotal-custo-precoTotal*taxa);
+  return {ing,emb,tempo,fixos,custo,precoTotal,precoUn,un,margem:margem*100};
+}
+["ing","emb","un","min","hora","margem","taxa","fixos"].forEach(id=>$(id).addEventListener("input",calc));
+calc();
+$("copyBtn").addEventListener("click",async()=>{
+  const r=calc();
+  const txt="Precificação confeitaria\nIngredientes: "+fmt(r.ing)+"\nEmbalagem: "+fmt(r.emb)+"\nMeu tempo: "+fmt(r.tempo)+"\nCustos fixos: "+fmt(r.fixos)+"\nCusto total: "+fmt(r.custo)+"\nMargem: "+r.margem+"%\nPreço sugerido: "+fmt(r.precoUn)+(r.un>1?" por unidade ("+fmt(r.precoTotal)+" no total)":"");
+  try{await navigator.clipboard.writeText(txt);$("copyMsg").textContent="Resumo copiado.";}
+  catch(e){$("copyMsg").textContent=txt;}
+});
+if(CAPTURE_ENDPOINT){
+  $("captureCard").hidden=false;
+  $("captureForm").addEventListener("submit",async e=>{
+    e.preventDefault();
+    const body=new FormData(); body.append("email",$("email").value); body.append("origem","calculadora_pt");
+    try{await fetch(CAPTURE_ENDPOINT,{method:"POST",body,mode:"no-cors"});
+      $("captureMsg").textContent="Pronto! Confira seu e-mail."; e.target.reset();}
+    catch(err){$("captureMsg").textContent="Não consegui enviar agora. Tente de novo em instantes.";}
+  });
+}
+</script>
+</body>
+</html>
