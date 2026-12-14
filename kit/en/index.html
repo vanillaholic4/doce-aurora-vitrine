@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Price Home Bakery Cakes and Track Orders (Spreadsheet)</title>
+<meta name="description" content="Practical tutorial: ingredient cost per unit, recipe costing, packaging, your time and margin on the final price, with a worked example. Plus how to track cake orders with deposit, balance and status.">
+<link rel="canonical" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/en/"><link rel="alternate" hreflang="pt-BR" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/"><link rel="alternate" hreflang="en" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/en/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Price Home Bakery Cakes and Track Orders">
+<meta property="og:description" content="Ingredients + packaging + your time + margin, with a worked example. No guessing, no orders lost in chat threads.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--brown:#4a2c17;--cream:#fff7ec;--sand:#f3e3cb;--accent:#c97a3d;--ink:#33241a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+header{background:var(--brown);color:#fff7ec;padding:2.2rem 1.2rem;text-align:center}
+header .kicker{letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;opacity:.85}
+h1{max-width:44rem;margin:.6rem auto;font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.2}
+header p{max-width:40rem;margin:0 auto;opacity:.92}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1.2rem 3rem}
+h2{color:var(--brown);margin-top:2.4rem;line-height:1.3}
+.formula{background:var(--sand);border-radius:14px;padding:1rem 1.2rem;font-weight:600;text-align:center}
+.example{background:#fff;border:1px solid var(--sand);border-radius:14px;padding:1rem 1.2rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+th,td{padding:.65rem .8rem;text-align:left;border-bottom:1px solid var(--sand)}
+th{background:var(--brown);color:#fff7ec}
+.cta{background:var(--brown);color:#fff7ec;border-radius:18px;padding:1.6rem;text-align:center;margin:2.6rem 0}
+.cta img{width:180px;max-width:60%;border-radius:12px}
+.cta .price{font-size:1.5rem;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:.9rem 1.6rem;border-radius:999px;margin-top:.6rem}
+.btn:hover{filter:brightness(1.07)}
+.small{font-size:.9rem;opacity:.85}
+footer{text-align:center;padding:1.5rem;font-size:.9rem;opacity:.8}
+a{color:var(--accent)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is the difference between margin and markup for cakes?","acceptedAnswer":{"@type":"Answer","text":"Markup adds a percentage on top of cost. Margin is the percentage of the final price left as gross profit. With an $18 cost and 40%: markup gives $25.20; a 40% margin gives $30, because 40% of $30 is $12."}},
+{"@type":"Question","name":"Should I charge for my time when pricing a cake?","acceptedAnswer":{"@type":"Answer","text":"If you do not count your time, your labor becomes an invisible discount. Multiply production minutes by your hourly rate and add it to cost before applying margin."}},
+{"@type":"Question","name":"How do I stop losing cake orders in messages?","acceptedAnswer":{"@type":"Answer","text":"Log every order outside the chat with pickup date, total, deposit paid, balance due and status. Simple rule: no deposit, no baking."}}]}
+</script>
+</head>
+<body>
+<header>
+<p class="kicker">Home Bakery Organized</p>
+<h1>How to price your home bakery cakes and keep orders organized</h1>
+<p>Guessed prices and orders buried in chat threads are the two most common leaks for home bakers. Here is the method, with a worked example. Do it on paper, or use the ready spreadsheet at the end.</p>
+</header>
+<main>
+
+<h2>1. Start with ingredient cost per unit</h2>
+<p>Never cost the whole package. Divide by package size:</p>
+<p class="formula">cost per unit = package price ÷ package size</p>
+<p>Fictional example: flour at $4.50 for a 1,000 g bag costs $0.0045 per gram. A recipe using 300 g carries $1.35 of flour. Do this for every ingredient and add them up: that total, not the package price, is your recipe cost.</p>
+
+<h2>2. Add packaging and your time</h2>
+<p>Box, board, ribbon and bag come out of your pocket on every sale. So does time: 60 minutes of baking, decorating and cleanup at $15/hour is $15 of labor cost. Skip it and you are paying to work, even when the till looks positive.</p>
+
+<h2>3. Apply margin on the final price, not on cost</h2>
+<p>This is the mistake that quietly underprices cakes. Adding 40% on cost (markup) is not a 40% margin:</p>
+<div class="example">
+<p><strong>Fictional example:</strong> total cost of $18 (ingredients + packaging + time).</p>
+<ul>
+<li>40% markup: $18 × 1.40 = <strong>$25.20</strong>. You keep $7.20, which is 28.6% of the price.</li>
+<li>40% margin: $18 ÷ (1 − 0.40) = <strong>$30</strong>. You keep $12, which is 40% of the price.</li>
+</ul>
+<p class="small">Margin here is gross profit, before platform fees, card fees and taxes. The final price is still your call: the math shows your floor, you know your customers.</p>
+</div>
+
+<h2>4. A good order is a logged order, with a deposit</h2>
+<p>A message thread is not an order system. Every order gets its own row, outside the chat:</p>
+<table>
+<tr><th>Field</th><th>Why it matters</th></tr>
+<tr><td>Customer and phone</td><td>Find the right conversation in seconds</td></tr>
+<tr><td>Items and pickup date</td><td>Bake what was ordered, for the right day</td></tr>
+<tr><td>Total, deposit paid, balance due</td><td>Know what is still owed without asking again</td></tr>
+<tr><td>Status</td><td>New → Confirmed → In production → Ready → Picked up</td></tr>
+</table>
+<p>Simple rule that prevents losses: <strong>no deposit, no baking</strong>. Ingredients bought for a customer who disappears are your money sitting in the fridge.</p>
+
+<h2>5. Weekly menu: sell each item on the day it actually sells</h2>
+<p>If cake jars sell on Friday and savory items only on Saturday, your menu should say so. Build a grid with items as rows and weekdays as columns, marking availability and the lead time special orders need. Fewer repeated questions, less baking for the wrong day.</p>
+
+<h2>6. Check the WhatsApp and Google basics</h2>
+<ul>
+<li>Shop photo and name readable at small size, matching your Instagram.</li>
+<li>Catalog with a real photo of every item, no stock photo passed off as your product.</li>
+<li>Catalog prices equal to what you charge today.</li>
+<li>Correct hours and service area on your Google Business Profile.</li>
+</ul>
+
+<h2>7. Monthly cash: only money that really moved</h2>
+<p>Log real money in and out, keeping shop money separate from personal money. Without that, "I think I am profitable" is a guess, because today's deposit may be paying for last week's ingredients.</p>
+
+<div class="cta">
+<h2 style="color:#fff7ec;margin-top:1rem">Want this ready in a spreadsheet?</h2>
+<p><strong>Home Bakery Organized</strong> is a spreadsheet (Excel or Google Sheets) with 8 tabs: Start here, Ingredients (cost per unit calculated), Recipe costing, Pricing (ingredients + packaging + time + your margin), Orders (deposit, balance, status), Weekly menu planner, WhatsApp and Google checklists, and Monthly cash. Includes a quick-start guide, with fictional examples to replace with your own numbers.</p>
+<p class="price">US$14.99 · instant download</p>
+<a class="btn" href="https://lucasschmidle.gumroad.com/l/xckobg?utm_source=github_pages&amp;utm_medium=organic&amp;utm_campaign=home_bakery_2026_12&amp;utm_content=tutorial_en">Get the spreadsheet</a>
+<p class="small">Digital download for your own business use. Not a course, not one-on-one support, and no sales results promised: your numbers and prices are your decision. Not tax, legal or food-safety advice.</p>
+</div>
+
+<h2>FAQ</h2>
+<h3>Do I need to know Excel?</h3>
+<p>No. You fill in the light cells with your prices and amounts; cost per unit, recipe cost, suggested price, balance due and cash totals are ready formulas. Works in Excel and Google Sheets (File → Import).</p>
+<h3>Is it for beginners?</h3>
+<p>Yes, especially for pricing your first products from real costs instead of copying a competitor whose costs you do not know.</p>
+<h3>What if I already have my prices?</h3>
+<p>Enter your costs and compare. If your current price covers ingredients, packaging, time and the margin you want, great. If not, you find the leak before selling more.</p>
+
+<p class="small"><a href="../">Ler em português</a></p>
+</main>
+<footer>Home Bakery Organized · free tutorial · fictional examples, replace with your own numbers</footer>
+</body>
+</html>
