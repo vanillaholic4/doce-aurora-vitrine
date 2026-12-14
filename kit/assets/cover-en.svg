@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#fff7ec"/>
+<rect width="1080" height="210" fill="#4a2c17"/>
+<text x="540" y="128" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="52" font-weight="700" letter-spacing="2" fill="#fff7ec" text-anchor="middle">HOME BAKERY ORGANIZED</text>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><text x="540" y="330" font-size="118" font-weight="800" fill="#4a2c17" text-anchor="middle">Price right.</text><text x="540" y="460" font-size="118" font-weight="800" fill="#4a2c17" text-anchor="middle">Orders</text><text x="540" y="590" font-size="118" font-weight="800" fill="#4a2c17" text-anchor="middle">organized.</text><rect x="130" y="740" width="820" height="92" rx="46" fill="#f3e3cb"/><text x="540" y="800" font-size="44" font-weight="700" fill="#4a2c17" text-anchor="middle">Pricing + recipe costing</text><rect x="130" y="858" width="820" height="92" rx="46" fill="#f3e3cb"/><text x="540" y="918" font-size="44" font-weight="700" fill="#4a2c17" text-anchor="middle">Order tracker</text><rect x="130" y="976" width="820" height="92" rx="46" fill="#f3e3cb"/><text x="540" y="1036" font-size="44" font-weight="700" fill="#4a2c17" text-anchor="middle">Weekly menu planner</text><rect x="130" y="1094" width="820" height="92" rx="46" fill="#f3e3cb"/><text x="540" y="1154" font-size="44" font-weight="700" fill="#4a2c17" text-anchor="middle">WhatsApp + Google checklists</text>
+<rect x="290" y="1230" width="500" height="92" rx="46" fill="#c97a3d"/>
+<text x="540" y="1290" font-size="46" font-weight="700" fill="#ffffff" text-anchor="middle">Instant download</text></g>
+</svg>
