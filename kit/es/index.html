@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo poner precio a tus pasteles caseros y controlar pedidos (planilla)</title>
+<meta name="description" content="Tutorial práctico: costo de ingredientes por unidad, costo de receta, empaque, tu tiempo y margen sobre el precio final, con ejemplo calculado. Y cómo controlar pedidos con anticipo, saldo y estado.">
+<link rel="canonical" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/es/"><link rel="alternate" hreflang="pt-BR" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/"><link rel="alternate" hreflang="en" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/en/"><link rel="alternate" hreflang="es" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/es/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cómo poner precio a tus pasteles caseros y controlar pedidos">
+<meta property="og:description" content="Ingredientes + empaque + tu tiempo + margen, con ejemplo calculado. Sin precios al ojo y sin pedidos perdidos en el chat.">
+<meta property="og:url" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/es/">
+<meta property="og:locale" content="es_419">
+<meta property="og:site_name" content="Repostería Casera Organizada">
+<meta property="og:image" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/assets/cover-es.svg">
+<meta property="og:image:type" content="image/svg+xml">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta property="og:image:alt" content="Repostería Casera Organizada: precios y costo de receta, control de pedidos, menú semanal, checklists de WhatsApp y Google">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cómo poner precio a tus pasteles caseros y controlar pedidos">
+<meta name="twitter:description" content="Ingredientes + empaque + tu tiempo + margen, con ejemplo calculado. Sin precios al ojo y sin pedidos perdidos en el chat.">
+<meta name="twitter:image" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/assets/cover-es.svg">
+<meta name="twitter:image:alt" content="Repostería Casera Organizada: precios y costo de receta, control de pedidos, menú semanal, checklists de WhatsApp y Google">
+<style>
+:root{--brown:#4a2c17;--cream:#fff7ec;--sand:#f3e3cb;--accent:#c97a3d;--ink:#33241a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+header{background:var(--brown);color:#fff7ec;padding:2.2rem 1.2rem;text-align:center}
+header .kicker{letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;opacity:.85}
+h1{max-width:44rem;margin:.6rem auto;font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.2}
+header p{max-width:40rem;margin:0 auto;opacity:.92}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1.2rem 3rem}
+h2{color:var(--brown);margin-top:2.4rem;line-height:1.3}
+.formula{background:var(--sand);border-radius:14px;padding:1rem 1.2rem;font-weight:600;text-align:center}
+.example{background:#fff;border:1px solid var(--sand);border-radius:14px;padding:1rem 1.2rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+th,td{padding:.65rem .8rem;text-align:left;border-bottom:1px solid var(--sand)}
+th{background:var(--brown);color:#fff7ec}
+.cta{background:var(--brown);color:#fff7ec;border-radius:18px;padding:1.6rem;text-align:center;margin:2.6rem 0}
+.cta img{width:180px;max-width:60%;border-radius:12px}
+.cta .price{font-size:1.5rem;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:.9rem 1.6rem;border-radius:999px;margin-top:.6rem}
+.btn:hover{filter:brightness(1.07)}
+.small{font-size:.9rem;opacity:.85}
+footer{text-align:center;padding:1.5rem;font-size:.9rem;opacity:.8}
+a{color:var(--accent)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cuál es la diferencia entre margen y markup en pasteles?","acceptedAnswer":{"@type":"Answer","text":"El markup suma un porcentaje sobre el costo. El margen es el porcentaje del precio final que queda como ganancia bruta. Con costo de $18 y 40%: el markup da $25.20; un margen del 40% da $30, porque el 40% de $30 es $12."}},
+{"@type":"Question","name":"¿Debo cobrar mi tiempo al poner precio a un pastel?","acceptedAnswer":{"@type":"Answer","text":"Si no cuentas tu tiempo, tu trabajo se vuelve un descuento invisible. Multiplica los minutos de producción por el valor de tu hora y súmalo al costo antes de aplicar el margen."}},
+{"@type":"Question","name":"¿Cómo dejo de perder pedidos en los mensajes?","acceptedAnswer":{"@type":"Answer","text":"Registra cada pedido fuera del chat con fecha de entrega, total, anticipo pagado, saldo y estado. Regla simple: sin anticipo, no se hornea."}}]}
+</script>
+</head>
+<body>
+<header>
+<p class="kicker">Repostería Casera Organizada</p>
+<h1>Cómo poner precio a tus pasteles caseros y mantener los pedidos organizados</h1>
+<p>Precios al ojo y pedidos enterrados en el chat son las dos fugas más comunes en repostería casera. Aquí está el método, con ejemplo calculado. Hazlo en papel o usa la planilla lista al final.</p>
+</header>
+<main>
+
+<h2>1. Empieza por el costo de ingredientes por unidad</h2>
+<p>Nunca cargues el paquete entero a la receta. Divide por el tamaño del paquete:</p>
+<p class="formula">costo por unidad = precio del paquete ÷ tamaño del paquete</p>
+<p>Ejemplo ficticio: harina a $4.50 la bolsa de 1,000 g cuesta $0.0045 por gramo. Una receta que usa 300 g lleva $1.35 de harina. Haz esto con cada ingrediente y suma: ese total, no el precio del paquete, es el costo de tu receta.</p>
+
+<h2>2. Suma empaque y tu tiempo</h2>
+<p>Caja, base, cinta y bolsa salen de tu bolsillo en cada venta. Y el tiempo también: 60 minutos de hornear, decorar y limpiar a $15 la hora son $15 de costo de trabajo. Si lo saltas, estás pagando por trabajar, aunque la caja se vea positiva.</p>
+
+<h2>3. Aplica el margen sobre el precio final, no sobre el costo</h2>
+<p>Este es el error que deja los pasteles baratos sin que te des cuenta. Sumar 40% sobre el costo (markup) no es un margen del 40%:</p>
+<div class="example">
+<p><strong>Ejemplo ficticio:</strong> costo total de $18 (ingredientes + empaque + tiempo).</p>
+<ul>
+<li>Markup del 40%: $18 × 1.40 = <strong>$25.20</strong>. Te quedan $7.20, que es el 28.6% del precio.</li>
+<li>Margen del 40%: $18 ÷ (1 − 0.40) = <strong>$30</strong>. Te quedan $12, que es el 40% del precio.</li>
+</ul>
+<p class="small">El margen aquí es ganancia bruta, antes de comisiones de plataforma, tarjeta e impuestos. El precio final sigue siendo tu decisión: la cuenta muestra tu piso, tú conoces a tus clientes.</p>
+</div>
+
+<h2>4. Un buen pedido es un pedido registrado, con anticipo</h2>
+<p>Un hilo de mensajes no es un sistema de pedidos. Cada pedido tiene su fila, fuera del chat:</p>
+<table>
+<tr><th>Campo</th><th>Por qué importa</th></tr>
+<tr><td>Cliente y teléfono</td><td>Encuentra la conversación correcta en segundos</td></tr>
+<tr><td>Productos y fecha de entrega</td><td>Hornea lo que pidieron, para el día correcto</td></tr>
+<tr><td>Total, anticipo pagado, saldo</td><td>Sabe cuánto falta sin volver a preguntar</td></tr>
+<tr><td>Estado</td><td>Nuevo → Confirmado → En producción → Listo → Entregado</td></tr>
+</table>
+<p>Regla simple que evita pérdidas: <strong>sin anticipo, no se hornea</strong>. Los ingredientes comprados para un cliente que desaparece son tu dinero guardado en el refrigerador.</p>
+
+<h2>5. Menú semanal: vende cada producto el día en que realmente se vende</h2>
+<p>Si el pastel en vaso se vende el viernes y lo salado solo el sábado, tu menú debe decirlo. Arma una tabla con productos en filas y días de la semana en columnas, marcando disponibilidad y la anticipación que necesitan los pedidos especiales. Menos preguntas repetidas, menos hornear para el día equivocado.</p>
+
+<h2>6. Revisa lo básico de WhatsApp y Google</h2>
+<ul>
+<li>Foto y nombre del negocio legibles en tamaño pequeño, iguales a tu Instagram.</li>
+<li>Catálogo con foto real de cada producto, sin foto de banco de imágenes como si fuera tuyo.</li>
+<li>Precios del catálogo iguales a lo que cobras hoy.</li>
+<li>Horarios y zona de atención correctos en tu Perfil de Empresa de Google.</li>
+</ul>
+
+<h2>7. Caja del mes: solo dinero que realmente se movió</h2>
+<p>Registra entradas y salidas reales, separando el dinero del negocio del personal. Sin eso, "creo que gano" es una suposición, porque el anticipo de hoy puede estar pagando los ingredientes de la semana pasada.</p>
+
+<!-- CTA-HOTMART-ES: al publicar en Hotmart, reemplazar el bloque "muy pronto" por precio US$14.99 + botón con link Hotmart + utm_content=tutorial_es -->
+<div class="cta">
+<img src="../assets/cover-es.svg" alt="Repostería Casera Organizada: precios y costo de receta, control de pedidos, menú semanal, checklists de WhatsApp y Google">
+<h2 style="color:#fff7ec;margin-top:1rem">¿Quieres esto listo en una planilla?</h2>
+<p><strong>Repostería Casera Organizada</strong> es una planilla (Excel o Google Sheets) con 8 pestañas: Empieza aquí, Ingredientes (costo por unidad calculado), Costo de receta, Precios (ingredientes + empaque + tiempo + tu margen), Pedidos (anticipo, saldo, estado), Menú semanal, Checklists de WhatsApp y Google, y Caja del mes. Incluye guía rápida, con ejemplos ficticios para reemplazar por tus números.</p>
+<p class="price">Versión en español: muy pronto</p>
+<p>Mientras tanto, prueba el método gratis con la calculadora de abajo. La misma planilla ya está disponible en inglés como <a href="https://lucasschmidle.gumroad.com/l/xckobg?utm_source=github_pages&amp;utm_medium=organic&amp;utm_campaign=reposteria_2026_12&amp;utm_content=tutorial_es_en" style="color:#f3e3cb">Home Bakery Organized (US$14.99)</a>.</p>
+<a class="btn" href="calculadora/">Usar la calculadora gratis</a>
+<p class="small">Descarga digital para uso en tu propio negocio. No es un curso, no es soporte individual y no promete ventas: tus números y precios son tu decisión. No es asesoría fiscal, legal ni de manipulación de alimentos.</p>
+</div>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Necesito saber Excel?</h3>
+<p>No. Completas las celdas claras con tus precios y cantidades; costo por unidad, costo de receta, precio sugerido, saldo y totales de caja son fórmulas listas. Funciona en Excel y Google Sheets (Archivo → Importar).</p>
+<h3>¿Es para principiantes?</h3>
+<p>Sí, sobre todo para poner precio a tus primeros productos desde costos reales en vez de copiar a una competidora cuyos costos no conoces.</p>
+<h3>¿Y si ya tengo mis precios?</h3>
+<p>Carga tus costos y compara. Si tu precio actual cubre ingredientes, empaque, tiempo y el margen que quieres, perfecto. Si no, encuentras la fuga antes de vender más.</p>
+
+<h2>Calculadora gratis de precios para pasteles</h2>
+<p>¿Quieres hacer la cuenta con tus números primero? Usa la <a href="calculadora/">calculadora gratis de precios para repostería casera</a>: ingredientes, empaque, tu tiempo y margen sobre el precio final, sin registro.</p>
+
+<p class="small"><a href="../">Ler em português</a> · <a href="../en/">Read in English</a></p>
+</main>
+<footer>Repostería Casera Organizada · tutorial gratis · ejemplos ficticios, reemplázalos por tus números</footer>
+</body>
+</html>

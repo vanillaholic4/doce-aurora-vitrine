@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora gratis de precios para pasteles y repostería casera</title>
+<meta name="description" content="Pon precio a tu pastel o postre sumando ingredientes, empaque y tu tiempo, con margen sobre el precio final. Gratis, sin registro, funciona en tu celular.">
+<link rel="canonical" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/es/calculadora/">
+<link rel="alternate" hreflang="es" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/es/calculadora/">
+<link rel="alternate" hreflang="en" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/en/pricing-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/calculadora-precificacao/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora gratis de precios para pasteles y repostería casera">
+<meta property="og:description" content="Ingredientes + empaque + tu tiempo + margen sobre el precio final. Sin precios al ojo.">
+<meta property="og:url" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/es/calculadora/">
+<meta property="og:image" content="https://vanillaholic4.github.io/doce-aurora-vitrine/kit/assets/cover-es.svg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--brown:#4a2c17;--cream:#fff7ec;--sand:#f3e3cb;--accent:#c97a3d;--ink:#33241a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:var(--brown);color:#fff7ec;padding:2rem 1.2rem;text-align:center}
+header .kicker{letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;opacity:.85}
+h1{max-width:44rem;margin:.6rem auto;font-size:clamp(1.6rem,4.5vw,2.4rem);line-height:1.2}
+header p{max-width:40rem;margin:0 auto;opacity:.92}
+main{max-width:44rem;margin:0 auto;padding:1.5rem 1.2rem 3rem}
+.card{background:#fff;border:1px solid var(--sand);border-radius:16px;padding:1.2rem;margin:1rem 0}
+label{display:block;font-weight:600;margin:.9rem 0 .3rem}
+label span{font-weight:400;opacity:.8;font-size:.92rem}
+input{width:100%;font-size:1.05rem;padding:.75rem .9rem;border:1.5px solid var(--sand);border-radius:10px;background:#fffdf8;color:var(--ink)}
+input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.result{background:var(--brown);color:#fff7ec;border-radius:16px;padding:1.4rem;text-align:center;margin:1.2rem 0}
+.result .price{font-size:2.4rem;font-weight:800;line-height:1.1}
+.result table{width:100%;margin-top:1rem;border-collapse:collapse;font-size:.98rem}
+.result td{padding:.35rem .4rem;border-top:1px solid rgba(255,247,236,.25);text-align:left}
+.result td:last-child{text-align:right;font-weight:700}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;cursor:pointer;text-decoration:none;font-weight:700;padding:.9rem 1.6rem;border-radius:999px;margin:.4rem .2rem;font-size:1rem}
+.btn.secondary{background:#fff;color:var(--brown);border:1.5px solid var(--sand)}
+.small{font-size:.9rem;opacity:.85}
+.warn{background:#fff3e0;border:1px solid #f0c48c;border-radius:12px;padding:.9rem 1.1rem}
+footer{text-align:center;padding:1.5rem;font-size:.9rem;opacity:.8}
+a{color:var(--accent)}
+@media print{header,.cta,.noprint{display:none}body{background:#fff}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de precios para repostería casera","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+</head>
+<body>
+<header>
+<p class="kicker">Herramienta gratis · Repostería Casera Organizada</p>
+<h1>Calculadora de precios para pasteles y repostería casera</h1>
+<p>Suma ingredientes, empaque y tu tiempo. El margen va sobre el precio final, como debe ser. Sin registro: la cuenta corre en tu celular y no se envía nada a ningún lado. Los valores están en dólares como ejemplo; usa tu moneda, la cuenta es la misma.</p>
+</header>
+<main>
+<div class="card">
+<label for="ing">Ingredientes de la receta ($) <span>— lo que realmente usaste, no el paquete entero</span></label>
+<input id="ing" type="number" inputmode="decimal" min="0" step="0.01" value="12.00">
+<div class="grid">
+<div><label for="emb">Empaque ($) <span>caja, cinta, base, bolsa</span></label>
+<input id="emb" type="number" inputmode="decimal" min="0" step="0.01" value="2.50"></div>
+<div><label for="un">Rinde (unidades) <span>1 = pastel entero</span></label>
+<input id="un" type="number" inputmode="numeric" min="1" step="1" value="1"></div>
+<div><label for="min">Tu tiempo (minutos) <span>hornear + decorar + limpiar</span></label>
+<input id="min" type="number" inputmode="numeric" min="0" step="1" value="60"></div>
+<div><label for="hora">Valor de tu hora ($)</label>
+<input id="hora" type="number" inputmode="decimal" min="0" step="0.50" value="15"></div>
+<div><label for="margem">Margen objetivo (%) <span>sobre el precio final</span></label>
+<input id="margem" type="number" inputmode="decimal" min="0" max="95" step="1" value="40"></div>
+<div><label for="fixos">Costos fijos (%) <span>gas, luz, agua, desgaste: 10 a 15% es común</span></label>
+<input id="fixos" type="number" inputmode="decimal" min="0" max="100" step="1" value="10"></div>
+<div><label for="taxa">Comisión de venta (%) <span>plataforma/tarjeta, si aplica</span></label>
+<input id="taxa" type="number" inputmode="decimal" min="0" max="90" step="0.1" value="0"></div>
+</div>
+<p class="small">Los valores iniciales son un ejemplo ficticio. Reemplázalos por tus números.</p>
+</div>
+
+<div class="result" aria-live="polite">
+<div>Precio sugerido <span id="perUnitLabel"></span></div>
+<div class="price" id="price">$0.00</div>
+<table>
+<tr><td>Ingredientes</td><td id="rIng">—</td></tr>
+<tr><td>Empaque</td><td id="rEmb">—</td></tr>
+<tr><td>Tu tiempo</td><td id="rTempo">—</td></tr>
+<tr><td>Costos fijos</td><td id="rFixos">—</td></tr>
+<tr><td>Costo total</td><td id="rCusto">—</td></tr>
+<tr><td>Lo que queda (margen, antes de impuestos)</td><td id="rSobra">—</td></tr>
+</table>
+</div>
+
+<p class="warn"><strong>Markup no es margen.</strong> Sumar 40% sobre el costo no deja un margen del 40% en el precio final. Esta calculadora divide el costo entre (1 − margen − comisión), y así conserva el margen que elegiste.</p>
+
+<div class="noprint" style="text-align:center">
+<button class="btn secondary" id="copyBtn" type="button">Copiar resumen</button>
+<button class="btn secondary" type="button" onclick="window.print()">Imprimir / guardar PDF</button>
+<p class="small" id="copyMsg" role="status"></p>
+</div>
+
+<!-- CTA-HOTMART-ES: al publicar en Hotmart, reemplazar "muy pronto" por precio US$14.99 + botón Hotmart utm_content=calculadora_es -->
+<div class="card cta" style="text-align:center">
+<h2>¿Quieres esto para cada producto, sin rehacer la cuenta?</h2>
+<p>La calculadora resuelve un producto a la vez. El kit <strong>Repostería Casera Organizada</strong> es la planilla con costo de ingredientes por unidad, precios de cada producto, control de pedidos con anticipo y saldo, menú semanal y caja del mes.</p>
+<p><strong>Versión en español: muy pronto.</strong> La misma planilla ya está en inglés como <a href="https://lucasschmidle.gumroad.com/l/xckobg?utm_source=github_pages&amp;utm_medium=organic&amp;utm_campaign=reposteria_2026_12&amp;utm_content=calculadora_es_en">Home Bakery Organized (US$14.99)</a>.</p>
+<p class="small">Producto digital. No promete ventas; tus precios son tu decisión. <a href="../">Lee el tutorial completo de precios y pedidos</a>.</p>
+</div>
+
+<p class="small"><a href="../../calculadora-precificacao/">Ler em português</a> · <a href="../../en/pricing-calculator/">Read in English</a></p>
+</main>
+<footer>Repostería Casera Organizada · calculadora gratis · ejemplos ficticios, usa tus números</footer>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = v => v.toLocaleString("es-419",{style:"currency",currency:"USD"});
+const num = id => Math.max(0, parseFloat(String($(id).value).replace(",",".")) || 0);
+function calc(){
+  const ing=num("ing"), emb=num("emb"), un=Math.max(1,Math.round(num("un"))||1);
+  const tempo=num("min")/60*num("hora");
+  const margem=Math.min(95,num("margem"))/100, taxa=Math.min(90,num("taxa"))/100;
+  const fixos=(ing+emb+tempo)*Math.min(100,num("fixos"))/100;
+  const custo=ing+emb+tempo+fixos, denom=1-margem-taxa;
+  const precoTotal=denom>0.01 ? custo/denom : 0, precoUn=precoTotal/un;
+  $("price").textContent=fmt(precoUn);
+  $("perUnitLabel").textContent=un>1 ? "por unidad" : "del producto";
+  $("rIng").textContent=fmt(ing); $("rEmb").textContent=fmt(emb);
+  $("rTempo").textContent=fmt(tempo); $("rFixos").textContent=fmt(fixos); $("rCusto").textContent=fmt(custo)+(un>1?" ("+fmt(custo/un)+"/unidad)":"");
+  $("rSobra").textContent=fmt(precoTotal-custo-precoTotal*taxa);
+  return {ing,emb,tempo,fixos,custo,precoTotal,precoUn,un,margem:margem*100};
+}
+["ing","emb","un","min","hora","margem","taxa","fixos"].forEach(id=>$(id).addEventListener("input",calc));
+calc();
+$("copyBtn").addEventListener("click",async()=>{
+  const r=calc();
+  const txt="Precio de repostería\nIngredientes: "+fmt(r.ing)+"\nEmpaque: "+fmt(r.emb)+"\nMi tiempo: "+fmt(r.tempo)+"\nCostos fijos: "+fmt(r.fixos)+"\nCosto total: "+fmt(r.custo)+"\nMargen: "+r.margem+"%\nPrecio sugerido: "+fmt(r.precoUn)+(r.un>1?" por unidad ("+fmt(r.precoTotal)+" total)":"");
+  try{await navigator.clipboard.writeText(txt);$("copyMsg").textContent="Resumen copiado.";}
+  catch(e){$("copyMsg").textContent=txt;}
+});
+</script>
+</body>
+</html>
